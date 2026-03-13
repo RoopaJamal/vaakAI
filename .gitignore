@@ -1,0 +1,27 @@
+# Virtual environment - never push this
+venv/
+
+# Data files - too large for GitHub
+data/
+
+# Trained model weights - too large
+checkpoints/
+
+# SentencePiece vocab files
+*.model
+*.vocab
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code settings
+.vscode/
+
+# Environment variables
+.env
+
+# Windows system files
+Thumbs.db
+desktop.ini
